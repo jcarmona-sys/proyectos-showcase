@@ -1,7 +1,7 @@
 # Portafolio tecnico jcarmona-sys
 
-Este repositorio publico documenta el alcance funcional de los proyectos de
-`jcarmona-sys` sin exponer el codigo fuente de los repositorios privados.
+Este repositorio publico documenta el alcance funcional de los proyectos del ingeniero en sistemas
+`Javier Carmona González` sin exponer el codigo fuente de los repositorios privados.
 
 La idea es que cualquier persona pueda entender que resuelve cada proyecto,
 que modulos incluye, que tecnologia usa y que evidencia visual existe, aunque
