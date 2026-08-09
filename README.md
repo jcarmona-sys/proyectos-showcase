@@ -1,4 +1,4 @@
-# Portafolio tecnico jcarmona-sys
+# Portafolio técnico
 
 Este repositorio publico documenta el alcance funcional de los proyectos del ingeniero en sistemas
 `Javier Carmona González` sin exponer el codigo fuente de los repositorios privados.
