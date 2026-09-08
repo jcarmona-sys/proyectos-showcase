@@ -25,8 +25,9 @@ integraciones, rutas de red, datos operativos o configuraciones sensibles.
 
 ### ITC
 
-Suite interna con resguardos, inventario, visor/editor PDF, operacion WOM web,
-formularios OTR/WOD y control documental integrado.
+Suite interna con resguardos, inventario, visor/editor PDF, operacion WOM web
+(WOD, OTR, AWR, WOB, EQUIPO), gestion CM/PCM y PCM 2.0, emision de DC-3 y
+credenciales (DC3c), formatos oficiales (RPTc) y control documental integrado.
 
 ![ITC Inventario](assets/screenshots/itc/inventario-equipos.png)
 
@@ -68,5 +69,6 @@ reportes y usuarios.
 
 ## Ultima revision
 
-Documentacion generada a partir de los repositorios remotos de GitHub revisados
-el 2026-07-07.
+Documentacion generada a partir de los repositorios internos revisados el
+2026-09-08 (ITC: WOM/ACCDBweb, CM/PCM y DC3c). El resto de fichas conservan su
+revision previa del 2026-07-07.
