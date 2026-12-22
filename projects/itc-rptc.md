@@ -1,15 +1,60 @@
-# ITC-RPTc
+# ITC-RPTc · Cableado y reportes
 
-Control web de cableado y reportes de inspección.
+**Tipo** Aplicación web · **Estado** En evolución
 
-**Código** · Privado | **Estado** · En evolución
+## Descripción y problema
 
-## Capacidades
+Relaciona cédulas de cableado y reportes de inspección sin modificar fuentes originales.
 
-- Consolidación de cédulas y control de reportes mediante importación de Excel en solo lectura.
+## Participación y alcance
 
-- Relación entre circuitos y reportes, seguimiento de pruebas y observaciones.
+Desarrollo de flujos de importación y generación documentado.
 
-- Generación de formatos editables Excel y vistas PDF.
+## Tecnologías
 
-- Flask, SQLite y procesamiento de hojas de cálculo.
+Python, Flask, SQLAlchemy, SQLite, openpyxl, ReportLab, Excel.
+
+## Arquitectura
+
+Aplicación web con importación sobre copias y almacenamiento local de cambios.
+
+## Funcionalidades
+
+- Seguimiento de circuitos y pruebas
+- Relación entre cédulas y reportes
+- Edición controlada y exportación
+- Plantillas XLSX y vistas PDF
+- Seguimiento de liberaciones
+
+## Integraciones
+
+- Excel se lee en modo de solo lectura
+- Conversión PDF depende del entorno de escritorio
+
+## Seguridad
+
+La documentación separa fuentes originales y salidas de trabajo.
+
+## Testing y calidad
+
+Se localizaron validaciones de importación y formatos. No se procesaron fuentes reales.
+
+## Evolución técnica
+
+Los formatos editables conservan las plantillas de origen.
+
+## Origen y alcance de la evidencia
+
+Monorepo local.
+
+## Evidencias visuales
+
+Evidencia visual corporativa pendiente de autorización de divulgación. Se ofrece documentación conceptual sanitizada.
+
+## Limitaciones
+
+La fidelidad visual y reglas de cada formato requieren revisión de calidad.
+
+## Enlaces públicos permitidos
+
+[Catálogo](../README.md) · [Cobertura](../docs/portfolio-coverage.md) · [Calidad](../engineering/quality-assurance.md)

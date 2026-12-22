@@ -1,19 +1,60 @@
 # Enrique
 
-Asistente musical multiusuario para Discord.
+**Tipo** Aplicación independiente · **Estado** Aplicación funcional
 
-**Código** · Privado | **Estado** · Aplicación funcional
+## Descripción y problema
 
-## Capacidades
+Ofrece reproducción musical y control por voz en Discord.
 
-- Colas por servidor, comandos slash, búsqueda y reproducción.
+## Participación y alcance
 
-- Solicitudes en lenguaje natural, transcripción local y síntesis de voz.
+Desarrollo del bot y servicios de voz documentado.
 
-- Preferencias y estadísticas con permisos por canal y rol.
+## Tecnologías
 
-- Python, discord.py, FFmpeg, Vosk y SQLite.
+Python, discord.py, FFmpeg, yt-dlp, Vosk, SQLite, TTS.
 
-## Evidencia visual
+## Arquitectura
 
-![overview](../assets/screenshots/enrique/overview.png)
+Bot por servidor con cola, servicios de voz y persistencia local.
+
+## Funcionalidades
+
+- Búsqueda y reproducción
+- Comandos slash
+- Transcripción de notas de voz
+- Preferencias y estadísticas
+
+## Integraciones
+
+- Discord y fuentes de audio compatibles
+
+## Seguridad
+
+Permisos por canal y rol, con secretos fuera del código.
+
+## Testing y calidad
+
+La documentación registra pruebas unitarias y diagnóstico de dependencias. No se conectó un bot real.
+
+## Evolución técnica
+
+Se incorporaron reconocimiento y manejo resiliente de voz.
+
+## Origen y alcance de la evidencia
+
+Repositorio privado independiente.
+
+## Evidencias visuales
+
+Material de demostración revisado. Las imágenes describen la versión representada.
+
+![Vista general de demostración](../assets/screenshots/enrique/overview.png)
+
+## Limitaciones
+
+La disponibilidad depende de servicios externos y permisos del servidor.
+
+## Enlaces públicos permitidos
+
+[Catálogo](../README.md) · [Cobertura](../docs/portfolio-coverage.md) · [Calidad](../engineering/quality-assurance.md)

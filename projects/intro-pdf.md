@@ -1,21 +1,58 @@
 # IntroPDF
 
-Editor de PDF de escritorio para revisión y organización documental.
+**Tipo** Aplicación de escritorio · **Estado** Aplicación interna
 
-**Código** · Privado | **Estado** · Aplicación interna
+## Descripción y problema
 
-## Capacidades
+Reúne operaciones habituales de revisión y preparación de PDF.
 
-- Visor con miniaturas, comentarios y herramientas de edición.
+## Participación y alcance
 
-- Organización de páginas, conversión y compresión.
+Desarrollo de la interfaz y procesamiento documental documentado.
 
-- Interfaz PySide6 con temas claro y oscuro y tareas en segundo plano.
+## Tecnologías
 
-## Evidencia visual
+Python, PySide6, PyMuPDF, pikepdf, openpyxl.
 
-![intro pdf dark](../assets/screenshots/itc/intro-pdf-dark.png)
+## Arquitectura
 
-![intro pdf light](../assets/screenshots/itc/intro-pdf-light.png)
+Visor de escritorio con operaciones documentales y tareas en segundo plano.
 
-![intro pdf comments](../assets/screenshots/itc/intro-pdf-comments.png)
+## Funcionalidades
+
+- Miniaturas y comentarios
+- Organización de páginas
+- Conversión y compresión
+- Tema claro y oscuro
+
+## Integraciones
+
+- Procesamiento de archivos locales y documentos de intercambio
+
+## Seguridad
+
+Los documentos de trabajo permanecen bajo control del usuario.
+
+## Testing y calidad
+
+Se localizaron validaciones de interfaz y empaquetado en la documentación.
+
+## Evolución técnica
+
+La aplicación mantenida reemplaza al prototipo PDF anterior.
+
+## Origen y alcance de la evidencia
+
+Monorepo local.
+
+## Evidencias visuales
+
+Evidencia visual corporativa pendiente de autorización de divulgación. Se ofrece documentación conceptual sanitizada.
+
+## Limitaciones
+
+Los formatos y firmas requieren validación específica según el documento.
+
+## Enlaces públicos permitidos
+
+[Catálogo](../README.md) · [Cobertura](../docs/portfolio-coverage.md) · [Calidad](../engineering/quality-assurance.md)
