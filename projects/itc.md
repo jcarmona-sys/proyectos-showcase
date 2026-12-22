@@ -1,39 +1,61 @@
-# ITC · Suite operativa
+# ITC · Ecosistema
 
-Suite de aplicaciones internas para digitalizar procesos administrativos, documentos y operación de obra.
+**Tipo** Monorepo · **Estado** Suite en evolución
 
-**Código** · Privado | **Estado** · En evolución
+## Descripción y problema
 
-## Capacidades
+Unifica procesos de operación, documentación y control que dependen de herramientas dispersas.
 
-- Resguardos e inventario con roles, consulta de equipos y generación de documentos.
+## Participación y alcance
 
-- IntroPDF para visualizar, organizar, convertir y editar PDF en escritorio.
+El alcance revisado comprende componentes e integración. La autoría exclusiva del ecosistema no está acreditada.
 
-- WOM y control documental integrados en la línea histórica basada en Python y Access.
+## Tecnologías
 
-- DC3c para emisión de DC-3, credenciales y constancias con seguimiento de generación y proyectos.
+PHP, Laravel, Livewire, Eloquent, MariaDB; Python y Node.js en aplicaciones independientes.
 
-- PCM 2.0 para control de obra, reportes diarios, catálogos y consulta del clima.
+## Arquitectura
 
-## Evidencia visual
+Suite modular con servicios de dominio, componentes web y permisos compartidos. Algunas aplicaciones conservan ejecución independiente.
 
-![inventario login](../assets/screenshots/itc/inventario-login.png)
+## Funcionalidades
 
-![resguardos login](../assets/screenshots/itc/resguardos-login.png)
+- Gestión de proyectos y personal
+- WOM, documentación y control de equipos
+- Aplicaciones de inventario, resguardos y documentos
+- Control de obra y seguimiento de evaluaciones
 
-![intro pdf dark](../assets/screenshots/itc/intro-pdf-dark.png)
+## Integraciones
 
-![intro pdf light](../assets/screenshots/itc/intro-pdf-light.png)
+- WOM reutiliza proyectos y personal; EQM aporta referencias cuando existe equivalencia
+- TCM y PCM tienen integración en revisión local
 
-![intro pdf comments](../assets/screenshots/itc/intro-pdf-comments.png)
+## Seguridad
 
-![dc3 persona](../assets/screenshots/demo/dc3-persona.png)
+Permisos por módulo y alcance por proyecto en los flujos verificados.
 
-## Fichas relacionadas
+## Testing y calidad
 
-- [IntroPDF](intro-pdf.md)
-- [DC3c](itc-dc3c.md)
-- [ITC-DOC](itc-doc.md)
-- [ITC-WOM](itc-wom.md)
-- [PCM 2.0](pcm-2.md)
+La documentación local registra pruebas de módulos y revisiones de integración. No se ejecutó la suite corporativa en esta auditoría.
+
+## Evolución técnica
+
+La línea histórica Python/Access convive con una evolución Laravel/Livewire.
+
+## Origen y alcance de la evidencia
+
+Monorepo y referencias locales de integración.
+
+## Evidencias visuales
+
+Evidencia visual corporativa pendiente de autorización de divulgación. Se ofrece documentación conceptual sanitizada.
+
+## Limitaciones
+
+La presencia de código o una rama no acredita despliegue ni aceptación de toda la suite.
+
+## Enlaces públicos permitidos
+
+[Catálogo](../README.md) · [Cobertura](../docs/portfolio-coverage.md) · [Calidad](../engineering/quality-assurance.md)
+
+[Arquitectura conceptual](../architecture/ecosystem.md)

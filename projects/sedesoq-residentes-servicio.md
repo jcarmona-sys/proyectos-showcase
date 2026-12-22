@@ -1,19 +1,58 @@
 # SEDESOQ · Residentes y servicio
 
-Exploración inicial de una propuesta para residentes y servicio social.
+**Tipo** Prototipo · **Estado** Exploración inicial
 
-**Código** · Público | **Estado** · Prototipo inicial
+## Descripción y problema
 
-## Capacidades
+Explora una propuesta de gestión de residentes y servicio social.
 
-- Planteamientos iniciales y prueba mínima de ejecución en Python.
+## Participación y alcance
 
-- El alcance funcional permanece en definición.
+Prototipo inicial documentado.
 
-## Evidencia visual
+## Tecnologías
 
-![ejecucion](../assets/screenshots/sedesoq/ejecucion.png)
+Python.
 
-## Repositorio público
+## Arquitectura
 
-[Ver repositorio](https://github.com/jcarmona-sys/SEDESOQ-ResidentesServicio)
+Prueba mínima de ejecución y planteamientos iniciales.
+
+## Funcionalidades
+
+- Ejecución básica
+- Documentación de alcance
+
+## Integraciones
+
+- Sin integración verificada
+
+## Seguridad
+
+Sin datos reales en la prueba descrita.
+
+## Testing y calidad
+
+Se revisó el punto de entrada Python. No existe evidencia de una suite funcional.
+
+## Evolución técnica
+
+Se conserva como exploración inicial.
+
+## Origen y alcance de la evidencia
+
+Repositorio público independiente.
+
+## Evidencias visuales
+
+Material de demostración revisado. Las imágenes describen la versión representada.
+
+![Ilustración de ejecución](../assets/screenshots/sedesoq/ejecucion.png)
+
+## Limitaciones
+
+El alcance permanece en definición.
+
+## Enlaces públicos permitidos
+
+[Catálogo](../README.md) · [Cobertura](../docs/portfolio-coverage.md) · [Calidad](../engineering/quality-assurance.md)

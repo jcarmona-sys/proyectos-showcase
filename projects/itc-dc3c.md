@@ -1,23 +1,59 @@
-# ITC DC3c
+# DC3c · Emisión documental
 
-Aplicación de escritorio para emisión de DC-3, credenciales y constancias.
+**Tipo** Aplicación de escritorio · **Estado** Aplicación interna
 
-**Código** · Privado | **Estado** · Aplicación interna
+## Descripción y problema
 
-## Capacidades
+Reduce trabajo manual al emitir constancias y credenciales desde plantillas.
 
-- Alta y edición de personal en ventanas independientes con validación de datos.
+## Participación y alcance
 
-- Emisión individual o por lote desde plantillas oficiales.
+Desarrollo de la aplicación y generadores documentado.
 
-- Selección de proyecto y lugar por emisión, responsables de firma y validación QR.
+## Tecnologías
 
-- Indicadores de progreso y tiempo restante para tareas de generación.
+Python, PySide6/Tk, SQLite, python-docx, PowerPoint, PyMuPDF, QR, openpyxl.
 
-- Historial de emisiones y temas claro y oscuro.
+## Arquitectura
 
-## Evidencia visual
+Aplicación de escritorio con persistencia local, generadores y verificación de emisiones.
 
-Formulario vacío de alta de personal, recortado para excluir el fondo.
+## Funcionalidades
 
-![dc3 persona](../assets/screenshots/demo/dc3-persona.png)
+- Alta y edición de personal
+- Emisión individual y por lote
+- Proyecto y lugar por emisión
+- Responsables de firma y snapshots
+- Progreso y tiempo estimado
+
+## Integraciones
+
+- Consulta pública de validación mediante identificadores opacos
+
+## Seguridad
+
+Validación de datos, control de acceso administrativo y conservación del historial.
+
+## Testing y calidad
+
+Se identificaron pruebas de generación, fechas y validación documental. No se usaron datos reales.
+
+## Evolución técnica
+
+La interfaz separó consulta y edición y agregó progreso para operaciones largas.
+
+## Origen y alcance de la evidencia
+
+Monorepo local.
+
+## Evidencias visuales
+
+Evidencia visual corporativa pendiente de autorización de divulgación. Se ofrece documentación conceptual sanitizada.
+
+## Limitaciones
+
+La autorización de firmas y plantillas corresponde a responsables del proceso.
+
+## Enlaces públicos permitidos
+
+[Catálogo](../README.md) · [Cobertura](../docs/portfolio-coverage.md) · [Calidad](../engineering/quality-assurance.md)

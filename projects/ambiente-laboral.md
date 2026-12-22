@@ -1,17 +1,58 @@
 # Evaluación del ambiente laboral
 
-Aplicación web de evaluación y seguimiento por operación.
+**Tipo** Aplicación web · **Estado** En evolución
 
-**Código** · Público | **Estado** · En evolución
+## Descripción y problema
 
-## Capacidades
+Recoge respuestas y presenta indicadores por operación.
 
-- Formulario para personal y panel de resultados.
+## Participación y alcance
 
-- Persistencia mediante Google Apps Script y Google Sheets.
+Desarrollo de formulario y panel documentado.
 
-- Indicadores por proyecto y operación, con exportaciones.
+## Tecnologías
 
-## Repositorio público
+JavaScript, HTML, CSS, Google Apps Script, Google Sheets.
 
-[Ver repositorio](https://github.com/jcarmona-sys/evaluacion-ambiente-laboral)
+## Arquitectura
+
+Frontend estático con API de Apps Script y tablas normalizadas en Sheets.
+
+## Funcionalidades
+
+- Formulario de evaluación
+- Panel de resultados
+- Indicadores por proyecto y operación
+- Exportaciones
+
+## Integraciones
+
+- GitHub Pages y Google Sheets
+
+## Seguridad
+
+La autorización administrativa se valida en backend; revisar configuración antes de publicación.
+
+## Testing y calidad
+
+Se revisaron el código del formulario y el servicio. No se enviaron respuestas.
+
+## Evolución técnica
+
+La evaluación añadió seguimiento por operación.
+
+## Origen y alcance de la evidencia
+
+Repositorio público independiente.
+
+## Evidencias visuales
+
+Evidencia visual corporativa pendiente de autorización de divulgación. Se ofrece documentación conceptual sanitizada.
+
+## Limitaciones
+
+Los permisos y la privacidad de datos requieren configuración institucional.
+
+## Enlaces públicos permitidos
+
+[Catálogo](../README.md) · [Cobertura](../docs/portfolio-coverage.md) · [Calidad](../engineering/quality-assurance.md)
