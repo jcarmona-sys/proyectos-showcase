@@ -1,45 +1,17 @@
 # CreationTools v1
 
-Coleccion de utilidades locales en Python para transformar datos, normalizar
-texto y preparar recursos administrativos.
+Colección de utilidades de escritorio para tareas administrativas.
 
-Repositorio original: `jcarmona-sys/CreationToolsv1`  
-Visibilidad del codigo: privado
+**Código** · Privado | **Estado** · Herramientas locales
 
-## Herramientas incluidas
+## Capacidades
 
-| Herramienta | Proposito |
-| --- | --- |
-| Separador de nombres | Normalizar nombres y dividir componentes |
-| Limpieza de textos | Estandarizar texto de origen tabular |
-| Creador de correos | Construir nombres y direcciones de correo |
-| Filtros | Depurar informacion en archivos de trabajo |
-| Firmas HTML | Generar firmas de correo consistentes |
-| Envios por lote | Flujos experimentales para automatizacion local |
+- Separación y normalización de nombres y textos.
 
-## Captura
+- Preparación de listados, correos y firmas HTML.
 
-![Herramienta de nombres](../assets/screenshots/creationtools/names-tool.png)
+- Python, Tkinter, pandas y openpyxl.
 
-## Casos de uso
+## Evidencia visual
 
-- Limpieza y normalizacion de archivos Excel/CSV.
-- Preparacion de listados de usuarios.
-- Estandarizacion de nombres y correos.
-- Generacion de firmas HTML.
-- Automatizacion de tareas administrativas repetitivas.
-
-## Stack
-
-| Area | Tecnologia |
-| --- | --- |
-| Runtime | Python |
-| Datos | pandas, openpyxl |
-| Interfaz | Tkinter |
-| HTML | Beautiful Soup |
-| Windows | pywin32 |
-
-## Estado
-
-Coleccion de herramientas internas. El codigo se mantiene privado porque puede
-contener flujos de automatizacion y formatos especificos de operacion.
+![names tool](../assets/screenshots/creationtools/names-tool.png)

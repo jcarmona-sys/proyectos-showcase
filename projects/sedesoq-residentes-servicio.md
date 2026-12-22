@@ -1,35 +1,19 @@
-# SEDESOQ Residentes Servicio
+# SEDESOQ · Residentes y servicio
 
-Repositorio inicial de exploracion para propuestas relacionadas con residentes
-y servicio social.
+Exploración inicial de una propuesta para residentes y servicio social.
 
-Repositorio original: `jcarmona-sys/SEDESOQ-ResidentesServicio`  
-Visibilidad del codigo: publico
+**Código** · Público | **Estado** · Prototipo inicial
 
-## Alcance actual
+## Capacidades
 
-Este repositorio conserva planteamientos iniciales y una prueba minima de
-ejecucion en Python. Todavia no representa un sistema productivo.
+- Planteamientos iniciales y prueba mínima de ejecución en Python.
 
-## Contenido
+- El alcance funcional permanece en definición.
 
-| Recurso | Descripcion |
-| --- | --- |
-| Planteamientos | Ideas y lineas de trabajo |
-| Prueba Python | Ejecucion minima del entorno |
-| Documentacion visual | Captura de referencia |
+## Evidencia visual
 
-## Captura
+![ejecucion](../assets/screenshots/sedesoq/ejecucion.png)
 
-![Prueba inicial](../assets/screenshots/sedesoq/ejecucion.png)
+## Repositorio público
 
-## Estado
-
-Prototipo inicial / exploracion.
-
-## Siguiente evolucion posible
-
-- Definir actores y flujo operativo.
-- Convertir planteamientos en requerimientos.
-- Prototipar formularios y reportes.
-- Separar backlog de producto y pruebas tecnicas.
+[Ver repositorio](https://github.com/jcarmona-sys/SEDESOQ-ResidentesServicio)

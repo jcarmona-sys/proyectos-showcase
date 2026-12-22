@@ -1,42 +1,21 @@
 # Sistema de Ventas
 
-Aplicacion web de gestion comercial desarrollada con Flask para centralizar
-inventario, clientes, ventas, facturacion, usuarios y reportes.
+Aplicación comercial web para inventario, clientes y ventas.
 
-Repositorio original: `jcarmona-sys/Ventas`  
-Visibilidad del codigo: privado
+**Código** · Privado | **Estado** · Demostración funcional
 
-## Funcionalidades
+## Capacidades
 
-| Modulo | Capacidades |
-| --- | --- |
-| Panel | Indicadores, actividad reciente y vision general |
-| Inventario | Productos, categorias, precios, stock y stock minimo |
-| Clientes | Expedientes, contacto e historial comercial |
-| Ventas | Captura de operaciones y actualizacion de inventario |
-| Facturacion | Comprobantes, tickets PDF y exportaciones |
-| Reportes | Tendencias, comparativos y analisis comercial |
-| Usuarios | Roles de administrador y vendedor |
-| Asistencia | Flujos auxiliares de soporte operativo |
+- Panel de indicadores, productos, clientes y operaciones.
 
-## Capturas
+- Facturación, tickets, reportes y exportaciones.
 
-| Dashboard | Login | Reportes |
-| --- | --- | --- |
-| ![Dashboard](../assets/screenshots/ventas/dashboard.png) | ![Login](../assets/screenshots/ventas/login.png) | ![Reportes](../assets/screenshots/ventas/reportes.png) |
+- Flask, SQLAlchemy, Jinja y SQLite con opción de MySQL.
 
-## Stack
+## Evidencia visual
 
-| Area | Tecnologia |
-| --- | --- |
-| Backend | Python, Flask |
-| ORM | SQLAlchemy |
-| Datos | SQLite para demo, MySQL configurable |
-| Autenticacion | Flask-Login, bcrypt |
-| Documentos | ReportLab, pandas, openpyxl |
-| Interfaz | Jinja, HTML, CSS, JavaScript |
+![dashboard](../assets/screenshots/ventas/dashboard.png)
 
-## Estado
+![login](../assets/screenshots/ventas/login.png)
 
-Demostracion funcional creada como propuesta comercial. No se publica el codigo
-privado ni datos de prueba generados localmente.
+![reportes](../assets/screenshots/ventas/reportes.png)

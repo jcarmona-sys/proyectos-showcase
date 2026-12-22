@@ -1,74 +1,74 @@
 # Portafolio técnico
 
-Este repositorio publico documenta el alcance funcional de los proyectos del ingeniero en sistemas
-`Javier Carmona González` sin exponer el codigo fuente de los repositorios privados.
+**Javier Carmona González** · Ingeniería en sistemas
 
-La idea es que cualquier persona pueda entender que resuelve cada proyecto,
-que modulos incluye, que tecnologia usa y que evidencia visual existe, aunque
-el repositorio original permanezca privado por contener logica interna,
-integraciones, rutas de red, datos operativos o configuraciones sensibles.
+Aplicaciones web, herramientas de escritorio y automatización para procesos operativos. Este portafolio presenta el alcance funcional, la tecnología y la evidencia visual de los proyectos.
 
-## Repositorios documentados
+## Proyectos destacados
 
-| Proyecto | Tipo | Estado publico del codigo | Ficha |
-| --- | --- | --- | --- |
-| ITC | Monorepo de apps internas | Privado | [Ver alcance](projects/itc.md) |
-| ITC-DOC | Control documental web | Privado | [Ver alcance](projects/itc-doc.md) |
-| ITC-DocList | Lista documental CRUD y sincronización | Privado | [Ver alcance](projects/itc-doclist.md) |
-| Nexo | Asistencia remota | Privado | [Ver alcance](projects/nexo.md) |
-| Enrique | Bot musical para Discord | Privado | [Ver alcance](projects/enrique.md) |
-| Ventas | Sistema comercial Flask | Privado | [Ver alcance](projects/ventas.md) |
-| CreationTools v1 | Utilidades locales Python | Privado | [Ver alcance](projects/creationtools.md) |
-| SEDESOQ Residentes Servicio | Prototipo inicial | Publico | [Ver alcance](projects/sedesoq-residentes-servicio.md) |
+| ITC-MCM · Materiales | PCM · Avance y rendimientos |
+| --- | --- |
+| [![Catálogo MCM](assets/screenshots/demo/mcm-catalogo.png)](projects/itc-mcm.md) | [![Dashboard PCM](assets/screenshots/demo/pcm-dashboard.png)](projects/pcm-rendimientos.md) |
+| Catálogo y accesos por proyecto. | Indicadores, curva S y seguimiento operativo. |
 
-## Vista rapida
+Las dos interfaces se muestran con datos ficticios.
 
-### ITC
+## Catálogo
 
-Suite interna con resguardos, inventario, visor/editor PDF, operacion WOM web
-(WOD, OTR, AWR, WOB, EQUIPO), gestion CM/PCM y PCM 2.0, emision de DC-3 y
-credenciales (DC3c), formatos oficiales (RPTc) y control documental integrado.
+### Operación y obra
 
-![ITC Inventario](assets/screenshots/itc/inventario-equipos.png)
+| Proyecto | Alcance | Estado |
+| --- | --- | --- |
+| [ITC](projects/itc.md) | Suite de inventario, resguardos, PDF y documentación | En evolución |
+| [DC3c](projects/itc-dc3c.md) | Emisión de DC-3, credenciales y constancias | Aplicación interna |
+| [IntroPDF](projects/intro-pdf.md) | Edición y revisión de PDF | Aplicación interna |
+| [ITC-DOC](projects/itc-doc.md) | Control documental y sincronización | Aplicación interna |
+| [ITC-DocList](projects/itc-doclist.md) | Lista documental con persistencia de cambios | Módulo integrado |
+| [ITC-WOM](projects/itc-wom.md) | WOM con Laravel y Livewire | Desarrollo independiente |
+| [WOM histórico](projects/itc-wom-historico.md) | Referencia Python y Access | Histórico |
+| [ITC PCM 2.0](projects/pcm-2.md) | Control de proyecto y reportes diarios | Aplicación interna |
+| [PCM · Rendimientos](projects/pcm-rendimientos.md) | Avance físico-financiero y reportes | En desarrollo |
+| [ITC-MCM](projects/itc-mcm.md) | Catálogo de materiales y permisos | Fase 1 |
+| [ITC-RPTc](projects/itc-rptc.md) | Cableado y formatos de inspección | En evolución |
 
-### ITC-DocList
+### Personal y seguimiento
 
-Lista documental responsive con CRUD, sincronización Excel/SQLite y persistencia de cambios.
+| Proyecto | Alcance |
+| --- | --- |
+| [Control de asistencias](projects/control-personal.md) | Personal, vigencias y métricas |
+| [Encuesta NOM-035](projects/nom035.md) | Captura QR y resultados |
+| [Evaluación del ambiente laboral](projects/ambiente-laboral.md) | Encuestas y seguimiento por operación |
+| [Validaciones ITC](projects/validaciones.md) | Consulta pública de constancias |
 
-![ITC-DocList](assets/screenshots/itc-doclist/dashboard.png)
+### Aplicaciones y automatización
 
-### Nexo
+| Proyecto | Alcance |
+| --- | --- |
+| [Nexo](projects/nexo.md) | Asistencia remota y gestión de sesiones |
+| [Enrique](projects/enrique.md) | Bot musical y voz para Discord |
+| [Ventas](projects/ventas.md) | Gestión comercial web |
+| [CreationTools](projects/creationtools.md) | Utilidades de escritorio |
+| [Invitación digital](projects/invitacion-digital.md) | Experiencia web y confirmaciones privadas |
+| [SEDESOQ](projects/sedesoq-residentes-servicio.md) | Prototipo de residentes y servicio social |
 
-Base de plataforma para asistencia remota con backend FastAPI, autenticacion
-JWT, registro de dispositivos, agente de pantalla y visor WebSocket.
+## Galería
 
-![Panel Nexo](assets/screenshots/nexo/nexo-dashboard.png)
+### IntroPDF
 
-### Enrique
+| Tema oscuro | Tema claro |
+| --- | --- |
+| [![IntroPDF oscuro](assets/screenshots/itc/intro-pdf-dark.png)](assets/screenshots/itc/intro-pdf-dark.png) | [![IntroPDF claro](assets/screenshots/itc/intro-pdf-light.png)](assets/screenshots/itc/intro-pdf-light.png) |
 
-Bot musical multiusuario para Discord con cola, comandos slash, voz,
-transcripcion local, TTS en espanol, memoria y estadisticas.
+### Enrique y Ventas
 
-![Enrique](assets/screenshots/enrique/overview.png)
+| Enrique | Ventas |
+| --- | --- |
+| [![Enrique](assets/screenshots/enrique/overview.png)](projects/enrique.md) | [![Ventas](assets/screenshots/ventas/dashboard.png)](projects/ventas.md) |
 
-### Ventas
+## Publicación y privacidad
 
-Aplicacion web comercial para inventario, clientes, ventas, facturacion,
-reportes y usuarios.
+Las fichas resumen capacidades verificadas en la documentación de cada proyecto. El código privado, las bases, credenciales, rutas internas y datos personales quedan fuera de este portafolio.
 
-![Ventas dashboard](assets/screenshots/ventas/dashboard.png)
+Las capturas de MCM y PCM proceden de las interfaces de desarrollo con respuestas de API simuladas y datos ficticios. El formulario de DC3c se recortó para excluir el fondo. Las demás imágenes son vistas de demostración o pantallas sin registros personales.
 
-## Criterio de publicacion
-
-- No se publica codigo fuente de repos privados.
-- No se publican credenciales, tokens, bases de datos, respaldos ni logs.
-- Las rutas internas y datos operativos se omiten o se describen de forma
-  general.
-- Las capturas se usan como evidencia visual del alcance implementado.
-- Las fichas se escriben para evaluacion, consulta y presentacion del trabajo.
-
-## Ultima revision
-
-Documentacion generada a partir de los repositorios internos revisados el
-2026-09-08 (ITC: WOM/ACCDBweb, CM/PCM y DC3c). El resto de fichas conservan su
-revision previa del 2026-07-07.
+Última revisión documental · 22 de diciembre de 2026.
