@@ -24,6 +24,6 @@ Las capturas corporativas sin autorización permanecen fuera del árbol propuest
 
 ## Límites
 
-La revisión de archivos de pruebas corporativas conserva el contexto de resultados históricos. No se ejecutaron pruebas sobre bases operativas. La visualización final de Markdown y SVG en GitHub requiere revisión de las solicitudes de cambio.
+La revisión de archivos de pruebas corporativas conserva el contexto de resultados históricos. No se ejecutaron pruebas sobre bases operativas. Se comprobó el renderizado en GitHub de los dos README, la ficha JZ-inv y la página de arquitectura. Las imágenes de esas páginas cargaron correctamente. La revisión visual del resto de fichas sigue disponible en las solicitudes de cambio.
 
 [Catálogo](../README.md) · [Calidad](../engineering/quality-assurance.md)
