@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="230" viewBox="0 0 1100 230" role="img">
+ <defs><linearGradient id="g"><stop stop-color="#102334"/><stop offset="1" stop-color="#183c48"/></linearGradient></defs>
+ <rect width="1100" height="230" rx="16" fill="url(#g)"/>
+ <g fill="none" stroke="#58c4b4" opacity=".45" stroke-width="2"><path d="M760 0 L900 90 L1050 20 M900 90 L1000 205 L1100 155 M760 230 L900 90 L1100 95"/><circle cx="900" cy="90" r="8"/><circle cx="1000" cy="205" r="6"/></g>
+ <text x="42" y="65" fill="#58c4b4" font-family="Segoe UI,Arial" font-size="15" letter-spacing="3">SOFTWARE ENGINEERING</text>
+ <text x="42" y="120" fill="#f3f7fa" font-family="Segoe UI,Arial" font-size="42" font-weight="700">Portafolio de ingeniería</text>
+ <text x="42" y="164" fill="#c4d5df" font-family="Segoe UI,Arial" font-size="20">Arquitectura · Desarrollo full-stack · Integración · Calidad</text></svg>
